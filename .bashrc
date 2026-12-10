@@ -27,12 +27,13 @@ rm /tmp/tmpfile
 # Silence MacOS message about zsh being default shell
 export BASH_SILENCE_DEPRECATION_WARNING=1
 
-alias ls='ls --color=auto'
-alias ll='ls -lh'
-alias gs='git status'
 alias gd='git diff'
 alias gds='git diff --staged'
 alias glo='git log --oneline -n 10'
+alias gs='git status'
+alias ll='ls -lh'
+alias ls='ls --color=auto'
+alias tad="tmux attach -d || tmux"
 if [ -f ~/.local/bin/nvim/bin/nvim ]; then
     alias vim='nvim'
 fi
